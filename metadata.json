@@ -1,6 +1,0 @@
-{
-  "name": "Arcade Dodge",
-  "description": "復古霓虹街機風格的「躲避大作戰」，包含發光向量圖形、Web Audio 街機音效、粒子爆炸、動態難度與觸控/鍵盤雙操作模式。",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
